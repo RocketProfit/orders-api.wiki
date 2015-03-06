@@ -8,7 +8,7 @@
  * fio
  * address
  * city
- * id_site
+ * site_id
  * ref
  * subids
  * number
