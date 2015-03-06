@@ -1,5 +1,5 @@
  ====Пример URL для обращения:====
- http://rocketprofit.ru/crm/api/CreateOrder?jsonp=myCallback&site_id=1&phone=82223334455&fio=Теркин%20Василий%20Василиевич
+ http://rocketprofit.ru/crm/api/CreateOrder?site_id=1&phone=82223334455&fio=Теркин%20Василий%20Василиевич
 
  Данне можно передавать методом GET или POST
 
